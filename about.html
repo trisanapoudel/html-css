@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Trisana Poudel</title>
+
+    <!-- Bootstrap CSS (my bootstrap.css file) -->
+    <link rel="stylesheet" href="bootstrap.css">
+
+    <!-- My own custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <span class="nav-logo">Trisana Poudel</span>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776; Menu</button>
+        </div>
+    </nav>
+
+    <div class="mobile-nav" id="mobileNavMenu">
+        <ul>
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="about.html" onclick="toggleMenu()">About</a></li>
+            <li><a href="blog.html" onclick="toggleMenu()">Blog</a></li>
+            <li><a href="skills.html" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <h2 class="section-heading">About Me</h2>
+
+        <div class="about-wrapper">
+            <div class="profile-pic">
+                <img src="image.png" alt="Profile picture">
+            </div>
+
+            <div class="about-text">
+                <p>Hello! My name is Trisana Poudel. I am currently studing BSc Information Technology student at the University of Sunderland with strong interest in Python programming and Artificial Intiligence. I enjoy learning new technology and building project that solve real-world problems. I started this blog to document everything I am learning throughout my course.</p>
+                <p>I enjoy front-end web development and I find building websites very fun. I am currently learning and targeting a succesful carrer path as a junior full-stack developer and pratical understanding of web development technology incliudng HTML, CSS, JavaScript and Bootstrap as part of my Full-Stack module.</p>
+                <p>Outside of studies I like reading articles and experimenting with small coding projects on my own. Attending university events can improves communication skills. Student should also distribute time for the leisure activities such as reading , listening music, or engaging with the educational content.</p>
+
+                <table class="about-table">
+                    <tr><td><strong>Name</strong></td><td>Trisana Poudel</td></tr>
+                    <tr><td><strong>University</strong></td><td>University of Sunderland</td></tr>
+                    <tr><td><strong>Degree</strong></td><td>BSc Information Technology</td></tr>
+                    <tr><td><strong>From</strong></td><td>Nepal</td></tr>
+                    <tr><td><strong>Interest</strong></td><td>Web Development, UI Design and Python</td></tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Trisana Poudel </p>
+        <p>&copy; 2025 Trisana Poudel. All rights reserved.</p>
+    </footer>
+
+    <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">&#8679; Top</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

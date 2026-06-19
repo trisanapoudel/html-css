@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills - Trisana Poudel</title>
+
+    <!-- Bootstrap CSS (my bootstrap.css file) -->
+    <link rel="stylesheet" href="bootstrap.css">
+
+    <!-- My own custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <span class="nav-logo">Trisana Poudel</span>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776; Menu</button>
+        </div>
+    </nav>
+
+    <div class="mobile-nav" id="mobileNavMenu">
+        <ul>
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="about.html" onclick="toggleMenu()">About</a></li>
+            <li><a href="blog.html" onclick="toggleMenu()">Blog</a></li>
+            <li><a href="skills.html" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+        <h2 class="section-heading">My Skills</h2>
+        <p class="section-sub">Technologies I have learnt so far in my BSc IT course.</p>
+
+        <div class="skills-box">
+
+            <div class="skill-item">
+                <div class="skill-top"><span>HTML</span><span>85%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="85"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>CSS</span><span>75%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="75"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>JavaScript</span><span>65%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="65"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>Bootstrap</span><span>70%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="70"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>Python</span><span>55%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="55"></div></div>
+            </div>
+
+            <div class="skill-item">
+                <div class="skill-top"><span>SQL</span><span>60%</span></div>
+                <div class="bar"><div class="bar-fill" data-w="60"></div></div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Trisana Poudel </p>
+        <p>&copy; 2025 Trisana Poudel. All rights reserved.</p>
+    </footer>
+
+    <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">&#8679; Top</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

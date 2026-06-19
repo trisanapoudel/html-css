@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Trisana Poudel</title>
+
+    <!-- Bootstrap CSS (my bootstrap.css file) -->
+    <link rel="stylesheet" href="bootstrap.css">
+
+    <!-- My own custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <span class="nav-logo">Trisana Poudel</span>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776; Menu</button>
+        </div>
+    </nav>
+
+    <div class="mobile-nav" id="mobileNavMenu">
+        <ul>
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="about.html" onclick="toggleMenu()">About</a></li>
+            <li><a href="blog.html" onclick="toggleMenu()">Blog</a></li>
+            <li><a href="skills.html" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- BLOG POSTS -->
+    <section id="posts" class="section grey-bg">
+        <h2 class="section-heading">My Blog Posts</h2>
+        <p class="section-sub">Blog focused on my personal learning process in IT, coding projects and during my studies.</p>
+
+        <div class="filters">
+            <button class="filter active" onclick="filterPosts('all', this)">All</button>
+            <button class="filter" onclick="filterPosts('webdev', this)">Web Dev</button>
+            <button class="filter" onclick="filterPosts('university', this)">University</button>
+            <button class="filter" onclick="filterPosts('tips', this)">Study Tips</button>
+        </div>
+
+        <div class="cards-row" id="cardsRow">
+
+            <div class="card" data-cat="webdev">
+                <div class="card-header html-color">HTML5</div>
+                <div class="card-content">
+                    <span class="badge green">Web Dev</span>
+                    <h3>Learning HTML for the First Time</h3>
+                    <p>When I first started learning HTML, it felt both exciting and a little bit confusing. I had no idea what a tag was. At the beginning, i started learning basics of an HTML document and how to build web pages with headings, paragraphs, images, and links .This post is about my experience starting from zero and making my first webpage.</p>
+                    <div class="card-bottom">
+                        <span>May 2025</span>
+                        <a href="blog.html">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="webdev">
+                <div class="card-header css-color">CSS3</div>
+                <div class="card-content">
+                    <span class="badge green">Web Dev</span>
+                    <h3>Making Pages Look Better with CSS</h3>
+                    <p>I always thought CSS was easy but it really surprised me. Well structures CSS is very readaable and assists easier orientation for the resources. Making pages look better with CSS that helps to increased my creativity and strengthened my interest in web development .Here is what I learnt about selectors, colors, layout, borders and the box model.</p>
+                    <div class="card-bottom">
+                        <span>June 2025</span>
+                        <a href="blog.html">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="webdev">
+                <div class="card-header js-color">JavaScript</div>
+                <div class="card-content">
+                    <span class="badge green">Web Dev</span>
+                    <h3>Writing My First JavaScript Function</h3>
+                    <p>My first JavaScript program changed text on a button click. This represents a small but meaningful achievement in my learning journey. It felt like magic! At first, understanding the syntax and how functions work was hard, with practice I was able to create simple functions and see them work on a webpage. In this post I explain how I did it step by step.</p>
+                    <div class="card-bottom">
+                        <span>July 2025</span>
+                        <a href="blog.html">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="webdev">
+                <div class="card-header bs-color">Bootstrap</div>
+                <div class="card-content">
+                    <span class="badge green">Web Dev</span>
+                    <h3>Why I Started Using Bootstrap</h3>
+                    <p>Bootstrap made it so much easier to build layouts that look good on mobile. It helps students to know the concept of responsive web design by the grif system. By using bootstrap, I can sketch buttons, forms, and layouts with less code and upgrade the overall appearance of websites. I no longer need to manually write all the responsive CSS by hand.</p>
+                    <div class="card-bottom">
+                        <span>August 2025</span>
+                        <a href="blog.html">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="university">
+                <div class="card-header uni-color">Uni Life</div>
+                <div class="card-content">
+                    <span class="badge blue">University</span>
+                    <h3>My First Weeks at University of Sunderland</h3>
+                    <p>I felt a little nervous at first but I had settled quickly because i was given a warm welcome by the university staff, seniors and my course mates. Starting university was exciting. Everything felt new, from exploring to the university learning environment. It has given me the chance to gain knowledge and start working towards my future career goals. This post is about how I made friends and got used to studying in the UK.</p>
+                    <div class="card-bottom">
+                        <span>September 2025</span>
+                        <a href="blog.html">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-cat="tips">
+                <div class="card-header tips-color">Tips</div>
+                <div class="card-content">
+                    <span class="badge orange">Study Tips</span>
+                    <h3>How I Manage My Study Schedule</h3>
+                    <p>Balancing lectures, assignments and personal life is difficult. Studying a little every day helps me to understand the subject better and it's less stressful before assingments. Practical coding, revision and frequent breaks is necessary for successful learning in this field. Here is the simple schedule system I use to stay on top of everything.</p>
+                    <div class="card-bottom">
+                        <span>October 2025</span>
+                        <a href="blog.html">Read more</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noPostsMsg" style="display:none; text-align:center; color:#999; margin-top:20px;">No posts in this category yet.</p>
+    </section>
+
+    <footer class="footer">
+        <p>Trisana Poudel </p>
+        <p>&copy; 2025 Trisana Poudel. All rights reserved.</p>
+    </footer>
+
+    <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">&#8679; Top</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

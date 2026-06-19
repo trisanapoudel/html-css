@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trisana Poudel - My Blog</title>
+
+    <!-- Bootstrap CSS (my bootstrap.css file) -->
+    <link rel="stylesheet" href="bootstrap.css">
+
+    <!-- My own custom styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ======= NAVIGATION ======= -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <span class="nav-logo">Trisana Poudel</span>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776; Menu</button>
+        </div>
+    </nav>
+
+    <!-- Mobile dropdown menu (shown when hamburger is clicked) -->
+    <div class="mobile-nav" id="mobileNavMenu">
+        <ul>
+            <li><a href="index.html" onclick="toggleMenu()">Home</a></li>
+            <li><a href="about.html" onclick="toggleMenu()">About</a></li>
+            <li><a href="blog.html" onclick="toggleMenu()">Blog</a></li>
+            <li><a href="skills.html" onclick="toggleMenu()">Skills</a></li>
+            <li><a href="contact.html" onclick="toggleMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ======= HERO / HOME ======= -->
+    <section id="home" class="hero">
+        <h1>Hi, I'm Trisana Poudel</h1>
+        <p>BSc IT Student &mdash; University of Sunderland</p>
+        <p> Exploring technologies, building projects and sharing my learning journey in IT and web development.</p>
+        <div class="hero-buttons">
+            <a href="blog.html" class="btn-green">Read My Blog</a>
+            <a href="contact.html" class="btn-white">Contact Me</a>
+        </div>
+    </section>
+
+    
+    <!-- ======= FOOTER ======= -->
+    <footer class="footer">
+        <p>Trisana Poudel </p>
+        <p>&copy; 2025 Trisana Poudel. All rights reserved.</p>
+    </footer>
+
+    <!-- Back to top button -->
+    <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">&#8679; Top</button>
+
+    <!-- My JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
